@@ -1,0 +1,7 @@
+# Lokal kompyuterda (bot.py, polling) ishlatish uchun.
+# Vercel FAQAT requirements.txt dan foydalanadi (openai).
+-r requirements.txt
+python-telegram-bot==21.6
+python-dotenv>=1.0.1
+# Claude ishlatsangiz oching:
+# anthropic>=0.40.0

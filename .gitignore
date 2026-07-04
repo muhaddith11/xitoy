@@ -1,0 +1,8 @@
+.env
+tutor.db
+tutor.db-wal
+tutor.db-shm
+__pycache__/
+*.pyc
+.venv/
+venv/
